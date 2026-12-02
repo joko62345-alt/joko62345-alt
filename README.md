@@ -19,4 +19,4 @@ I build practical software with a focus on clean structure and clear design.
 ### Contact
 
 - GitHub: [@joko62345-alt](https://github.com/joko62345-alt)
-- Email: your-email@example.com
+- Email: kpcjoko@gmail.com
