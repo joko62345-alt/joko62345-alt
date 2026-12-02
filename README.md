@@ -1,4 +1,6 @@
-# Jokoest
+<div align="center">
+  <img src="assets/banner.svg" alt="Jokoest - Developer, Indonesia" width="100%" />
+</div>
 
 Developer based in Indonesia, working on web, mobile, and information systems.
 
