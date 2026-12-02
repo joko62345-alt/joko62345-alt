@@ -1,53 +1,22 @@
-<!-- JOKOEST | MODERN NUSANTARA -->
+# Jokoest
 
-<div align="center">
+Developer based in Indonesia, working on web, mobile, and information systems.
 
-# JOKOEST
-### DEVELOPER • INDONESIA 🇮🇩
-
-**Rooted in Culture, Driven by Technology.**
-
-Web Development · Mobile Development · Information Systems
+I build practical software with a focus on clean structure and clear design.
 
 ---
 
-### ✦ ABOUT ME ✦
+### Focus
 
-I'm an Indonesian developer interested in creating digital experiences through technology, creativity, and meaningful design.
+- Web development
+- Mobile development
+- Information systems analysis and design
 
-🌿 Inspired by Indonesian heritage  
-💻 Exploring Web & Mobile Development  
-🚀 Building useful digital solutions  
-🎯 Focused on clean and functional design
+### Stack
 
----
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,java,git,github&perline=8" alt="Tech stack" />
 
-### ✦ TECHNOLOGY ✦
+### Contact
 
-<img src="https://skillicons.dev/icons?i=php,laravel,html,css,js,dart,flutter,mysql,git,github,vscode" />
-
----
-
-### ✦ FEATURED PROJECTS ✦
-
-| Project | Description |
-|:---|:---|
-| [JemberGo](https://github.com/joko62345-alt/jembergo) | Jember Tourism Information System |
-| [TEFA Pengolahan Kopi](https://github.com/joko62345-alt/tefapengolahankopi) | Coffee Processing Project |
-| [TefaMilk](https://github.com/joko62345-alt/TefaMilk) | Web Development Project |
-
----
-
-### ✦ GITHUB STATISTICS ✦
-
-<img src="https://github-readme-stats.vercel.app/api?username=joko62345-alt&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=joko62345-alt&theme=tokyonight&hide_border=true" />
-
----
-
-### INDONESIA • NUSANTARA
-
-*Tradition in Identity. Innovation in Technology.*
-
-</div>
+- GitHub: [@joko62345-alt](https://github.com/joko62345-alt)
+- Email: your-email@example.com
